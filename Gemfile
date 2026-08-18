@@ -23,7 +23,7 @@ gem "jbuilder"
 gem "bcrypt", "~> 3.1.7"
 
 # CV parsing
-gem "pdf-reader", "~> 2.0"
+gem "pdf-reader", "~> 2.16"
 gem "docx"
 
 # Phone validation
